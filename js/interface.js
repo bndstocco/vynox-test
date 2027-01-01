@@ -58,6 +58,7 @@
  };
  function goToChapter(i){
    VX.showChapter(i);
+   if(window.matchMedia('(max-width: 900px)').matches)return;
    if(VX.pinned){
      const top=window.scrollY+$('.story').getBoundingClientRect().top-$('.nav').offsetHeight;
      window.scrollTo({top:top+i*VX.step,behavior:'instant'});

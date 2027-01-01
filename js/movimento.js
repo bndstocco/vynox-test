@@ -72,21 +72,10 @@
      copy.style.opacity=String(1-clamp((p-.19)*1.75));
    }
    startY=y;
-   if(VX.pinned){
-     const idx=clamp(Math.round((navH-a.top)/VX.step),0,chapters.length-1);
-     VX.showChapter(idx);
-   }else if(winW<=720 && a.bottom>0 && a.top<winH){
-     /* No mobile, os capítulos não ficam presos: a cena acompanha o item que cruza o eixo de leitura. */
-     const target=winH*.57;
-     let idx=VX.chapter,best=Infinity,found=false;
-     chapters.forEach((chapter,i)=>{
-       const r=chapter.getBoundingClientRect();
-       const center=r.top+r.height*.5;
-       const distance=Math.abs(center-target);
-       if(r.bottom>navH && r.top<winH && distance<best){best=distance;idx=i;found=true}
-     });
-     if(found)VX.showChapter(idx);
-   }
+if(VX.pinned){
+      const idx=clamp(Math.round((navH-a.top)/VX.step),0,chapters.length-1);
+      VX.showChapter(idx);
+    }
    if(a.bottom>=0 && a.top<=winH){
      frames.style.setProperty('--bob',(phase(a)-.5)*-34+'px');
    }
