@@ -250,7 +250,7 @@
 /* Ajustes de composição Vynox: hero, portfólio e serviços sob medida. */
 @media(min-width:901px){
  .object{right:3.2%;width:min(55%,max(552px,77svh),780px)}
- .slide-deck.showcase{height:clamp(720px,calc(100svh - var(--nav) - 2 * var(--space) - 72px),980px)}
+ .slide-deck.showcase{height:clamp(420px,50vh,600px)}
  .screen .heading{margin-bottom:clamp(42px,4.4vw,76px)}
  .solutions{grid-template-columns:minmax(330px, .88fr) minmax(0,1.52fr);gap:8%;align-items:center}
  .service-list{gap:0}
