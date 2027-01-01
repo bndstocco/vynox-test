@@ -1,0 +1,88 @@
+@keyframes enter{from{opacity:0;transform:translateY(21px)}}
+@keyframes type{from{transform:translateY(110%) rotate(3deg)}}
+@keyframes glass{from{opacity:0;scale:.73;rotate:-13deg;filter:blur(14px) brightness(2)}}
+@keyframes blink{0%,55%,100%{opacity:0}70%{opacity:.72}}
+@keyframes scrollmark{0%,100%{transform:translateY(-3px)}55%{transform:translateY(4px)}}
+@keyframes wave{to{transform:scaleY(.26)}}
+@keyframes ticker{to{transform:translateX(-33.3333333%)}}
+@keyframes wipe{from{clip-path:inset(0 100% 0 0 round 18px)}to{clip-path:inset(0 0 0 0 round 0)}}
+@keyframes expand{from{scale:1.14}}
+@keyframes plane{from{opacity:0;translate:0 45px;scale:.89;rotate:6deg}}
+@keyframes stroke{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes bubble{from{opacity:0;translate:0 12px;scale:.94}}
+@keyframes breathe{50%{opacity:.8}}
+@keyframes pulse{from{translate:0 5px}to{translate:0 -6px}}
+@keyframes pinwheel{to{transform:rotate(360deg)}}
+@media(min-width:721px){
+ h1 i{animation:type .93s var(--ease) both;transform-origin:left center}
+ h1 span:nth-child(2) i{animation-delay:.08s}h1 span:nth-child(3) i{animation-delay:.16s}
+ .heroCopy{transform:translateY(var(--slip,0))}
+}
+@media(max-width:720px){
+ h1{animation:enter .8s .12s var(--ease) both}
+}
+.heroCopy .kicker,.nav .wrap,.heroCopy p,.hero .actions,.controls{animation:enter .84s var(--ease) both}
+.heroCopy p{animation-delay:.29s}.hero .actions{animation-delay:.4s}.controls{animation-delay:.54s}
+.object{translate:0 var(--rise,0);scale:var(--zoom,1);rotate:var(--turn,0deg);}
+.drift{will-change:transform}
+.flare{animation:blink 5.7s infinite}.flare.b{animation-delay:-3.2s}
+.discover .ic{animation:scrollmark 1.78s var(--ease) infinite}
+
+
+.track{animation:ticker 38s linear infinite}
+.track i{animation:pinwheel 14s linear infinite}
+.ticker:hover .track{animation-play-state:paused}
+.ready [data-in]{opacity:0;translate:0 37px;transition:opacity .82s var(--ease) var(--delay),translate .9s var(--ease) var(--delay)}
+.ready [data-in].in,.ready [data-in]:focus-within{opacity:1;translate:0}
+@keyframes revealText{from{clip-path:inset(-.15em -.2em 100%)}to{clip-path:inset(-.15em -.2em -.2em)}}
+.ready h2.in[data-in]{animation:revealText .94s var(--ease) var(--delay) backwards}
+.frames,.step-line article,.art{transform:perspective(1200px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .55s var(--ease)}
+.scene.on{animation:wipe .78s var(--ease)}
+.scene.on>img{animation:expand 1.35s var(--ease)}
+.mock{margin-top:var(--bob,0px)}
+.scene.on .mock{animation:plane .85s .1s var(--ease) both}
+.scene.on :is(.query,.badge){animation:plane .72s .27s var(--ease) both,pulse 2.8s 1s alternate infinite ease-in-out}
+.scene.on .graph path:last-child{stroke-dasharray:1;animation:stroke 1.34s .42s var(--ease) both}
+.scene.on .chat p{animation:bubble .55s .56s var(--ease) both}
+.scene.on .chat p+p{animation-delay:1.2s}
+
+.art img{transition:transform .8s var(--ease)}
+.big .art,dialog[open],details[open]>div,.menu-open .nav nav{animation:enter .48s var(--ease) both}
+
+.btn:before{content:"";position:absolute;z-index:-1;inset:-50% -30%;transition:transform .7s var(--ease);transform:translateX(-100%) rotate(24deg);background:linear-gradient(90deg,transparent 28%,#ffffff55,transparent 70%)}
+@media(hover:hover){
+ .btn:hover:before{transform:translateX(100%) rotate(24deg)}
+ .btn:hover{transform:translateY(-3px)}.orange:hover{box-shadow:0 10px 42px #fe591f4a}
+ .navcta:hover,.glass:hover,.round:hover{background:var(--fg);color:var(--bg)}
+ .light .round:hover{color:white}
+ .btn:hover .ic:last-child,.link:hover .ic:last-child,.foot a:hover .ic{transform:translate(2px,-2px)}
+ .hero .glass:hover .ic{transform:translateY(3px)}
+ .link:hover,.foot a:hover,.legal :is(a,button):hover,summary:hover,.prnav button:hover,.chapter:hover,.discover:hover{color:var(--fire)}
+ .chapter:hover{padding-inline-start:5px}.chapter{transition:padding .4s var(--ease),color .3s}
+ .post:hover img{transform:scale(1.1)}.post:hover>.ic{transform:scale(1.22)}
+ .round:hover .ic{transform:scale(1.12)}
+ .step-line article:hover .ic{transform:scale(1.15) rotate(-8deg)}
+ .checklist label:hover span{border-color:var(--fire)}
+}
+.still{scroll-behavior:auto}
+.still *,.still *:after,.still *:before{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+.still :is(.frames,.step-line article,.art){transform:none}
+.still.ready [data-in]{opacity:1;translate:none;clip-path:none}
+.still .flare,.still .hero canvas{display:none}
+.still .track{margin:auto}
+.still .ticker{overflow:auto;scrollbar-width:thin}
+.still .track>div[aria-hidden]{display:none}
+.still .track span:first-child{padding-left:22px}
+.still .step-line{--fill:100%!important}
+.still .pinned,.story:not(.pin) .pinned{position:relative;top:auto}
+@media(min-width:721px) and (max-height:689px){
+ .story:not(.pin),.story:not(.pin) .pinned{height:auto;min-height:0}
+ .story:not(.pin) .pinned{padding-block:74px}
+}
+/* Animações cinematográficas permanecem ativas independentemente da preferência do sistema. */
+@keyframes tiles{from{opacity:0;clip-path:inset(0 0 94%);transform:perspective(1000px) rotateX(23deg) translateY(25px)}to{opacity:1;clip-path:inset(0)}}
+.reels.in .post{animation:tiles .95s var(--ease) calc(var(--n)*60ms) backwards}
+.reels .art img{translate:0 var(--reveal,0%);scale:1.11}
+
+
+.still .reels .art img{translate:none;scale:1}

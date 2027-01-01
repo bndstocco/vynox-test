@@ -1,0 +1,416 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vynox — Site, Google e Instagram para sua empresa</title>
+<meta name="description" content="Site exclusivo, Perfil da Empresa no Google, Instagram profissional com 18 artes e WhatsApp Business. Conheça os projetos e o pacote da Vynox.">
+<meta name="theme-color" content="#090909">
+<link rel="canonical" href="https://vynox.net.br/">
+<meta property="og:title" content="Vynox — Presença digital completa">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://vynox.net.br/">
+<meta property="og:image" content="https://vynox.net.br/og-image.png">
+<meta property="og:description" content="Seu site, o Google e o Instagram conectados ao WhatsApp da sua empresa.">
+<link rel="icon" href="favicon.png">
+<link rel="preload" href="assets/fontes/geist.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/cenas.css">
+<link rel="stylesheet" href="css/responsivo.css">
+<link rel="stylesheet" href="css/cinema.css">
+<link rel="stylesheet" href="css/movimento.css">
+<script defer src="js/config.js"></script>
+<script defer src="js/interface.js"></script>
+<script defer src="js/sequencias.js"></script>
+<script defer src="js/movimento.js"></script>
+<script defer src="js/ondas.js"></script>
+</head>
+<body id="topo">
+<a class="skip" href="#principal">Pular para o conteúdo</a>
+<!-- Ícones Lucide. Avisos em assets/LICENCA-LUCIDE.txt -->
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" class="sprite" aria-hidden="true"><defs>
+<symbol id="i-ArrowRight" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+<symbol id="i-ArrowLeft" viewBox="0 0 24 24"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></symbol>
+<symbol id="i-ArrowUpRight" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></symbol>
+<symbol id="i-ArrowDown" viewBox="0 0 24 24"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></symbol>
+<symbol id="i-ArrowUp" viewBox="0 0 24 24"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></symbol>
+<symbol id="i-ChevronDown" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+<symbol id="i-ChevronRight" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+<symbol id="i-Menu" viewBox="0 0 24 24"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></symbol>
+<symbol id="i-X" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+<symbol id="i-Search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></symbol>
+<symbol id="i-Check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+<symbol id="i-Plus" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></symbol>
+<symbol id="i-Globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></symbol>
+<symbol id="i-ChartNoAxesCombined" viewBox="0 0 24 24"><path d="M12 16v5"/><path d="M16 14.639V21"/><path d="M20 10.656V21"/><path d="m22 3-8.646 8.646a.5.5 0 0 1-.708 0L9.354 8.354a.5.5 0 0 0-.707 0L2 15"/><path d="M4 18.463V21"/><path d="M8 14.656V21"/></symbol>
+<symbol id="i-Send" viewBox="0 0 24 24"><path d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z"/><path d="M20.7 3.3 9.34 14.66"/></symbol>
+<symbol id="i-MessageCircle" viewBox="0 0 24 24"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"/></symbol>
+<symbol id="i-MapPin" viewBox="0 0 24 24"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol>
+<symbol id="i-MonitorSmartphone" viewBox="0 0 24 24"><path d="M10 14v4"/><path d="M18 5a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h7"/><path d="M7 18h4"/><rect x="15" y="9" width="7" height="12" rx="2"/></symbol>
+<symbol id="i-MousePointer2" viewBox="0 0 24 24"><path d="M13.97 15.76a3 3 0 0 1 1.8-1.8l5.71-2.08a1 1 0 0 0-.1-1.8l-17-7a1 1 0 0 0-1.3 1.3l7 17a1 1 0 0 0 1.86-.04z"/></symbol>
+<symbol id="i-CodeXml" viewBox="0 0 24 24"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></symbol>
+<symbol id="i-ChartSpline" viewBox="0 0 24 24"><path d="M3 3v16a2 2 0 0 0 2 2h16"/><path d="M7 16c.5-2 1.5-7 4-7 2 0 2 3 4 3 2.5 0 4.5-5 5-7"/></symbol>
+<symbol id="i-ShoppingBag" viewBox="0 0 24 24"><path d="M16 10a4 4 0 0 1-8 0"/><path d="M3.103 6.034h17.794"/><path d="M3.4 5.467a2 2 0 0 0-.4 1.2V20a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6.667a2 2 0 0 0-.4-1.2l-2-2.667A2 2 0 0 0 17 2H7a2 2 0 0 0-1.6.8z"/></symbol>
+<symbol id="i-Gauge" viewBox="0 0 24 24"><path d="m12 14 4-4"/><path d="M3.34 19a10 10 0 1 1 17.32 0"/></symbol>
+<symbol id="i-Pause" viewBox="0 0 24 24"><rect x="14" y="3" width="5" height="18" rx="1"/><rect x="5" y="3" width="5" height="18" rx="1"/></symbol>
+<symbol id="i-Play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"/></symbol>
+<symbol id="i-PanelTop" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M3 9h18"/></symbol>
+<symbol id="i-Smartphone" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2" ry="2"/><path d="M12 18h.01"/></symbol>
+<symbol id="i-Monitor" viewBox="0 0 24 24"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></symbol>
+<symbol id="i-Settings2" viewBox="0 0 24 24"><path d="M14 17H5"/><path d="M19 7h-9"/><circle cx="17" cy="17" r="3"/><circle cx="7" cy="7" r="3"/></symbol>
+<symbol id="i-Expand" viewBox="0 0 24 24"><path d="m15 15 6 6"/><path d="m15 9 6-6"/><path d="M21 16v5h-5"/><path d="M21 8V3h-5"/><path d="M3 16v5h5"/><path d="m3 21 6-6"/><path d="M3 8V3h5"/><path d="M9 9 3 3"/></symbol>
+<symbol id="i-Heart" viewBox="0 0 24 24"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"/></symbol>
+<symbol id="i-Bookmark" viewBox="0 0 24 24"><path d="M17 3a2 2 0 0 1 2 2v15a1 1 0 0 1-1.496.868l-4.512-2.578a2 2 0 0 0-1.984 0l-4.512 2.578A1 1 0 0 1 5 20V5a2 2 0 0 1 2-2z"/></symbol>
+<symbol id="i-Radio" viewBox="0 0 24 24"><path d="M16.247 7.761a6 6 0 0 1 0 8.478"/><path d="M19.075 4.933a10 10 0 0 1 0 14.134"/><path d="M4.925 19.067a10 10 0 0 1 0-14.134"/><path d="M7.753 16.239a6 6 0 0 1 0-8.478"/><circle cx="12" cy="12" r="2"/></symbol>
+<symbol id="i-SlidersHorizontal" viewBox="0 0 24 24"><path d="M10 5H3"/><path d="M12 19H3"/><path d="M14 3v4"/><path d="M16 17v4"/><path d="M21 12h-9"/><path d="M21 19h-5"/><path d="M21 5h-7"/><path d="M8 10v4"/><path d="M8 12H3"/></symbol>
+<symbol id="i-Layers" viewBox="0 0 24 24"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"/><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"/></symbol>
+<symbol id="i-Mail" viewBox="0 0 24 24"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></symbol>
+<symbol id="i-Phone" viewBox="0 0 24 24"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></symbol>
+<symbol id="i-Sparkles" viewBox="0 0 24 24"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"/><path d="M20 2v4"/><path d="M22 4h-4"/><circle cx="4" cy="20" r="2"/></symbol>
+<symbol id="i-RefreshCw" viewBox="0 0 24 24"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></symbol>
+<symbol id="i-WA" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M20.52 3.48A11.94 11.94 0 0 0 12.02 0C5.4 0 .02 5.38.02 12c0 2.12.55 4.19 1.6 6.02L0 24l6.13-1.6A11.95 11.95 0 0 0 12.01 24h.01c6.61 0 11.99-5.38 11.99-12 0-3.2-1.25-6.21-3.49-8.52ZM12.02 21.82h-.01a9.9 9.9 0 0 1-5.05-1.38l-.36-.21-3.64.95.97-3.55-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.46 4.45-9.91 9.92-9.91 2.65 0 5.14 1.03 7.01 2.91a9.84 9.84 0 0 1 2.9 7.01c0 5.46-4.45 9.91-9.99 9.91Zm5.44-7.43c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.49 0 1.47 1.07 2.89 1.22 3.09.15.2 2.1 3.2 5.08 4.49.71.31 1.27.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35Z"/></symbol>
+<symbol id="i-IG" viewBox="0 0 24 24"><rect x="2.25" y="2.25" width="19.5" height="19.5" rx="5.8"/><circle cx="12" cy="12" r="4.65"/><circle cx="18" cy="6.2" r="1.2" stroke="none" fill="currentColor"/></symbol>
+<symbol id="i-G" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M23 12.26c0-.82-.07-1.61-.21-2.37H12v4.48h6.17a5.27 5.27 0 0 1-2.29 3.46C11.51 20.7 5.35 17.69 5.35 12A6.72 6.72 0 0 1 12 5.18c1.72 0 3.27.59 4.49 1.74l3.33-3.34C17.75 1.65 15.12.5 12 .5a11.5 11.5 0 0 0 0 23c6.65 0 11-4.77 11-11.24Z"/></symbol>
+
+<symbol id="i-Gallery" viewBox="0 0 24 24"><rect x="3" y="5" width="16" height="16" rx="3"/><path d="M7 2h12a3 3 0 0 1 3 3v12M3 18l5-5 3 3 4-4 4 4"/><circle cx="8.5" cy="9.5" r="1.5"/></symbol>
+<symbol id="i-Connect" viewBox="0 0 24 24"><rect x="3" y="3" width="6" height="6" rx="1.5"/><rect x="15" y="15" width="6" height="6" rx="1.5"/><path d="M9 6h5a4 4 0 0 1 4 4v1M15 18h-5a4 4 0 0 1-4-4v-1M16 9l2 2 2-2M4 15l2-2 2 2"/></symbol>
+<symbol id="i-Brand" viewBox="0 0 24 24"><circle cx="9" cy="9" r="6"/><rect x="9" y="9" width="12" height="12" rx="3"/></symbol>
+</defs></svg>
+<header class="nav">
+ <div class="wrap">
+  <a href="#topo" class="logo"><img src="assets/marca/vynox.png" width="320" height="107" alt="Vynox"></a>
+  <nav id="links" aria-label="Navegação principal">
+   <a href="#pacote">O pacote</a><a href="#projetos">Projetos</a><a href="#servicos">Serviços</a><a href="#oferta">Investimento</a><a href="#faq">Dúvidas</a>
+   <a class="mob" href="#diagnostico">Diagnóstico</a>
+  </nav>
+  <div class="tools"><a class="btn navcta" target="_blank" rel="noopener noreferrer" href="https://wa.me/5554999150639?text=Ol%C3%A1%2C%20Vynox%21%20Quero%20conversar%20sobre%20um%20projeto.">Fale conosco <svg class="ic" aria-hidden="true"><use href="#i-ArrowUpRight"/></svg></a>
+  <button id="menu" class="round mob" aria-label="Abrir menu" aria-expanded="false" aria-controls="links"><svg class="ic" aria-hidden="true"><use href="#i-Menu"/></svg> <svg class="ic" aria-hidden="true"><use href="#i-X"/></svg></button></div>
+ </div>
+ <div class="progress" aria-hidden="true"></div>
+</header>
+<main id="principal">
+<section class="hero" aria-labelledby="title">
+ <div class="ambient" aria-hidden="true"></div>
+ <canvas aria-hidden="true"></canvas>
+ <div class="wrap stage">
+  <div class="heroCopy">
+   <div class="kicker"><b></b>Design e desenvolvimento web</div>
+   <h1 id="title"><span><i>Presença</i></span> <span><i>digital</i></span> <span><i>completa.</i></span></h1>
+   <p>Sua empresa no Google, um site exclusivo e um Instagram profissional com <strong>18 artes personalizadas.</strong> Tudo conectado ao seu WhatsApp Business.</p>
+   <div class="actions"><a class="btn orange" target="_blank" rel="noopener noreferrer" href="https://wa.me/5554999150639?text=Ol%C3%A1%2C%20Vynox%21%20Tenho%20interesse%20no%20pacote%20Presen%C3%A7a%20Digital%20Completa."><svg class="ic" aria-hidden="true"><use href="#i-WA"/></svg> Quero o pacote</a><a class="btn glass" href="#pacote">Ver o que inclui <svg class="ic" aria-hidden="true"><use href="#i-ArrowDown"/></svg></a></div>
+  </div>
+  <nav class="object" aria-label="Canais da sua presença digital">
+    <div class="net">
+     <div class="radar" aria-hidden="true"><i></i><i></i><i></i><i></i><span class="wire" style="--a:-90deg;--i:0"><i></i></span>
+<span class="wire" style="--a:-30deg;--i:1"><i></i></span>
+<span class="wire" style="--a:30deg;--i:2"><i></i></span>
+<span class="wire" style="--a:90deg;--i:3"><i></i></span>
+<span class="wire" style="--a:150deg;--i:4"><i></i></span>
+<span class="wire" style="--a:210deg;--i:5"><i></i></span>
+</div>
+     <div class="hub" aria-hidden="true"><div class="drift"><picture><img src="assets/marca/vx-menor.webp" alt="" fetchpriority="high" width="1536" height="1024"></picture>
+    <i class="flare a"></i><i class="flare b"></i></div></div>
+     <a href="#presenca-google" style="--x:50.00%;--y:11.00%;--i:0" class="node"><span><svg class="ic" aria-hidden="true"><use href="#i-Globe"/></svg></span><small>Site</small></a>
+<a href="#artes" style="--x:83.77%;--y:30.50%;--i:1" class="node"><span><svg class="ic" aria-hidden="true"><use href="#i-IG"/></svg></span><small>Instagram</small></a>
+<a href="#conversa" style="--x:83.77%;--y:69.50%;--i:2" class="node"><span><svg class="ic" aria-hidden="true"><use href="#i-WA"/></svg></span><small>WhatsApp</small></a>
+<a href="#analise" style="--x:50.00%;--y:89.00%;--i:3" class="node"><span><svg class="ic" aria-hidden="true"><use href="#i-ChartNoAxesCombined"/></svg></span><small>Análise</small></a>
+<a href="#presenca-google" style="--x:16.23%;--y:69.50%;--i:4" class="node"><span><svg class="ic" aria-hidden="true"><use href="#i-MapPin"/></svg></span><small>Google Maps</small></a>
+<a href="#performance" style="--x:16.23%;--y:30.50%;--i:5" class="node"><span><svg class="ic" aria-hidden="true"><use href="#i-Search"/></svg></span><small>SEO</small></a>
+
+    </div>
+  </nav>
+  <div class="controls">
+    <a href="#pacote" class="discover"><svg class="ic" aria-hidden="true"><use href="#i-ArrowDown"/></svg> <span>Role para explorar</span></a>
+
+  </div>
+ </div>
+</section>
+<div class="ticker"><div class="track"><div><span><svg class="ic" aria-hidden="true"><use href="#i-G"/></svg> Google</span><i></i><span><svg class="ic" aria-hidden="true"><use href="#i-IG"/></svg> Instagram</span><i></i><span><svg class="ic" aria-hidden="true"><use href="#i-WA"/></svg> WhatsApp</span><i></i><span><svg class="ic" aria-hidden="true"><use href="#i-MapPin"/></svg> Google Maps</span><i></i><span><svg class="ic" aria-hidden="true"><use href="#i-ChartNoAxesCombined"/></svg> Analytics</span><i></i><span><svg class="ic" aria-hidden="true"><use href="#i-Globe"/></svg> Web Design</span><i></i><span><svg class="ic" aria-hidden="true"><use href="#i-Search"/></svg> SEO</span><i></i></div><div aria-hidden="true"><span><svg class="ic" aria-hidden="true"><use href="#i-G"/></svg> Google</span><i></i><span><svg class="ic" aria-hidden="true"><use href="#i-IG"/></svg> Instagram</span><i></i><span><svg class="ic" aria-hidden="true"><use href="#i-WA"/></svg> WhatsApp</span><i></i><span><svg class="ic" aria-hidden="true"><use href="#i-MapPin"/></svg> Google Maps</span><i></i><span><svg class="ic" aria-hidden="true"><use href="#i-ChartNoAxesCombined"/></svg> Analytics</span><i></i><span><svg class="ic" aria-hidden="true"><use href="#i-Globe"/></svg> Web Design</span><i></i><span><svg class="ic" aria-hidden="true"><use href="#i-Search"/></svg> SEO</span><i></i></div><div aria-hidden="true"><span><svg class="ic" aria-hidden="true"><use href="#i-G"/></svg> Google</span><i></i><span><svg class="ic" aria-hidden="true"><use href="#i-IG"/></svg> Instagram</span><i></i><span><svg class="ic" aria-hidden="true"><use href="#i-WA"/></svg> WhatsApp</span><i></i><span><svg class="ic" aria-hidden="true"><use href="#i-MapPin"/></svg> Google Maps</span><i></i><span><svg class="ic" aria-hidden="true"><use href="#i-ChartNoAxesCombined"/></svg> Analytics</span><i></i><span><svg class="ic" aria-hidden="true"><use href="#i-Globe"/></svg> Web Design</span><i></i><span><svg class="ic" aria-hidden="true"><use href="#i-Search"/></svg> SEO</span><i></i></div></div></div>
+<section id="pacote" class="story" aria-label="Como funciona o pacote">
+ <div class="pinned wrap">
+  <div class="storyCopy">
+   <div class="kicker" data-in><b></b>O pacote</div>
+   <h2 data-in>Da busca ao <em>contato.</em></h2>
+   <div class="chapters"><button class="chapter" id="presenca-google" aria-pressed="true"><span>01</span><span>Site e Google<span class="explain"><span>Seu cliente pesquisa na cidade, encontra seu perfil no Google e conhece seus serviços em um site exclusivo.</span></span></span><svg class="ic" aria-hidden="true"><use href="#i-ArrowRight"/></svg></button>
+<button class="chapter" id="marca" aria-pressed="false"><span>02</span><span>Instagram e identidade<span class="explain"><span>Bio, destaques e 18 artes personalizadas apresentam a mesma marca que o cliente viu no site.</span></span></span><svg class="ic" aria-hidden="true"><use href="#i-ArrowRight"/></svg></button>
+<button class="chapter" id="conversa" aria-pressed="false"><span>03</span><span>WhatsApp Business<span class="explain"><span>Botões e formulários levam o pedido para uma conversa com seu catálogo, perfil e mensagens já configurados.</span></span></span><svg class="ic" aria-hidden="true"><use href="#i-ArrowRight"/></svg></button>
+<button class="chapter" id="analise" aria-pressed="false"><span>04</span><span>Análise de visitas<span class="explain"><span>Configuramos as ferramentas do Google e acompanhamos o desempenho para entender de onde vêm as visitas.</span></span></span><svg class="ic" aria-hidden="true"><use href="#i-ArrowRight"/></svg></button></div>
+  </div>
+  <div class="frames" aria-hidden="true">
+   <div class="scene on" style="--hue:#617a99">
+    <img loading="lazy" src="assets/estudio/13.webp" alt="">
+    <div class="browser mock">
+     <div class="bar"><i></i><i></i><i></i><span><svg class="ic" aria-hidden="true"><use href="#i-Globe"/></svg> suaempresa.com.br</span></div>
+     <div class="cover"><img loading="lazy" src="assets/portfolio/lf.webp" alt=""><span>LF <small>COBERTURAS</small></span><strong>Coberturas<br>metálicas.</strong><span>Peça uma proposta <svg class="ic" aria-hidden="true"><use href="#i-ArrowUpRight"/></svg></span></div>
+    </div>
+    <div class="query"><svg class="ic" aria-hidden="true"><use href="#i-Search"/></svg> <span>Coberturas no Vale do Itajaí</span> <svg class="ic" aria-hidden="true"><use href="#i-MapPin"/></svg></div>
+   </div>
+   <div class="scene" style="--hue:#ad380d">
+    <img loading="lazy" src="assets/estudio/33.webp" alt="">
+    <div class="miniFeed mock"><img src="assets/estudio/18.webp" loading="lazy" alt="">
+<img src="assets/estudio/15.webp" loading="lazy" alt="">
+<img src="assets/estudio/11.webp" loading="lazy" alt="">
+<img src="assets/estudio/27.webp" loading="lazy" alt="">
+<img src="assets/estudio/24.webp" loading="lazy" alt="">
+<img src="assets/estudio/9.webp" loading="lazy" alt="">
+<img src="assets/estudio/14.webp" loading="lazy" alt="">
+<img src="assets/estudio/16.webp" loading="lazy" alt="">
+<img src="assets/estudio/21.webp" loading="lazy" alt=""></div><div class="badge"><svg class="ic" aria-hidden="true"><use href="#i-IG"/></svg> <span>18 artes</span></div>
+   </div>
+   <div class="scene" style="--hue:#185a48">
+    <img loading="lazy" src="assets/estudio/10.webp" alt="">
+    <div class="chat mock"><span><svg class="ic" aria-hidden="true"><use href="#i-WA"/></svg> WhatsApp Business</span><p>Olá! Vi o projeto no site. Vocês atendem na minha cidade?</p><p>Oi! Qual é o seu bairro?</p><div>Mensagem <svg class="ic" aria-hidden="true"><use href="#i-Send"/></svg></div></div>
+   </div>
+   <div class="scene" style="--hue:#57528e">
+    <img loading="lazy" src="assets/estudio/17.webp" alt="">
+    <div class="graph mock"><span><svg class="ic" aria-hidden="true"><use href="#i-ChartSpline"/></svg> Visitas ao site</span>
+     <svg viewBox="0 0 400 180"><defs><linearGradient id="shade" x2="0" y2="1"><stop stop-color="#ff6724" stop-opacity=".42"/><stop offset="1" stop-color="#ff6724" stop-opacity="0"/></linearGradient></defs><path fill="url(#shade)" d="M0 155 Q38 156 66 128 T125 117 T200 85 T280 71 T343 51 T400 14 V180 H0Z"/><path d="M0 155 Q38 156 66 128 T125 117 T200 85 T280 71 T343 51 T400 14" pathLength="1" stroke="#ff7b3b" fill="none" stroke-width="4"/></svg>
+     <small>Exemplo ilustrativo</small>
+    </div>
+   </div>
+   <div class="counter"><span>01</span> / 04</div>
+  </div>
+ </div>
+</section>
+<section id="projetos" class="portfolio light sequence">
+ <div class="wrap screen">
+  <div class="heading">
+   <div><div data-in class="kicker"><b></b>Portfólio</div><h2 data-in>Projetos <em>no ar.</em></h2></div>
+   <div class="arrows" data-in><button class="round" data-project="-1" aria-label="Projeto anterior"><svg class="ic" aria-hidden="true"><use href="#i-ArrowLeft"/></svg></button><button class="round" data-project="1" aria-label="Próximo projeto"><svg class="ic" aria-hidden="true"><use href="#i-ArrowRight"/></svg></button></div>
+  </div>
+  <div data-in class="showcase slide-deck" tabindex="0" role="region" aria-label="Projetos. Role a página ou use as setas para trocar.">
+   <article class="project slide lf on"><img loading="lazy" src="assets/portfolio/lf.webp" alt="Detalhe da cobertura metálica contra o céu azul">
+<div><small>01 / 05 &nbsp; • &nbsp; Site institucional</small><h3>LF Coberturas</h3><p>Coberturas metálicas no Vale do Itajaí. Do portfólio de obras ao pedido de orçamento pelo WhatsApp.</p>
+<a class="btn white" target="_blank" rel="noopener noreferrer" href="https://lf-cobertura.vercel.app/">Ver projeto <svg class="ic" aria-hidden="true"><use href="#i-ArrowUpRight"/></svg></a></div></article>
+<article class="project slide eletrostocco" inert><img loading="lazy" src="assets/portfolio/eletrostocco.webp" alt="Close de um painel de distribuição elétrica">
+<div><small>02 / 05 &nbsp; • &nbsp; Landing page</small><h3>Eletrostocco</h3><p>Serviços elétricos em Passo Fundo. O cliente identifica o problema e pode chamar um eletricista na hora.</p>
+<a class="btn white" target="_blank" rel="noopener noreferrer" href="https://eletrostocco.com/">Ver projeto <svg class="ic" aria-hidden="true"><use href="#i-ArrowUpRight"/></svg></a></div></article>
+<article class="project slide cj" inert><img loading="lazy" src="assets/portfolio/cj.webp" alt="Planta arquitetônica, amostras e maquete sobre a mesa">
+<div><small>03 / 05 &nbsp; • &nbsp; Site institucional</small><h3>CJ Construções</h3><p>Uma apresentação dos serviços e das obras da construtora para quem está planejando construir.</p>
+<a class="btn white" target="_blank" rel="noopener noreferrer" href="https://cj-construcoes.vercel.app/">Ver projeto <svg class="ic" aria-hidden="true"><use href="#i-ArrowUpRight"/></svg></a></div></article>
+<article class="project slide lzz" inert><img loading="lazy" src="assets/portfolio/lzz.webp" alt="Composição com console e personagens de videogame">
+<div><small>04 / 05 &nbsp; • &nbsp; Loja e assistência</small><h3>LZZ Games</h3><p>Produtos para gamers e assistência técnica em Passo Fundo reunidos em uma vitrine digital.</p>
+<a class="btn white" target="_blank" rel="noopener noreferrer" href="https://lzzgames-previa.vercel.app/">Ver projeto <svg class="ic" aria-hidden="true"><use href="#i-ArrowUpRight"/></svg></a></div></article>
+<article class="project slide amaral" inert><img loading="lazy" src="assets/portfolio/amaral.webp" alt="Estrutura de vigas metálicas iluminada pelo sol">
+<div><small>05 / 05 &nbsp; • &nbsp; Site institucional</small><h3>Amaral Estrutura Metálica</h3><p>Estruturas para galpões, mezaninos e coberturas em um portfólio com acesso direto ao orçamento.</p>
+<a class="btn white" target="_blank" rel="noopener noreferrer" href="https://amaralestruturametalica.vercel.app/">Ver projeto <svg class="ic" aria-hidden="true"><use href="#i-ArrowUpRight"/></svg></a></div></article>
+  </div>
+  <div class="prnav rail" data-in><button aria-pressed="true"><span>01</span>LF Coberturas</button>
+<button aria-pressed="false"><span>02</span>Eletrostocco</button>
+<button aria-pressed="false"><span>03</span>CJ Construções</button>
+<button aria-pressed="false"><span>04</span>LZZ Games</button>
+<button aria-pressed="false"><span>05</span>Amaral</button></div><span class="sr" id="prstatus" aria-live="polite"></span>
+ </div>
+</section>
+<section id="artes" class="posts section">
+ <div class="wrap heading">
+  <div><div data-in class="kicker"><b></b>Instagram profissional</div><h2 data-in><em>18 artes</em> com a<br>cara da sua marca.</h2></div>
+  <div data-in><p>Da bio aos destaques, organizamos seu perfil e criamos posts para apresentar serviços, tirar dúvidas e convidar para uma conversa.</p>
+  <a class="link" target="_blank" rel="noopener noreferrer" href="https://www.instagram.com/vynox.web/"><svg class="ic" aria-hidden="true"><use href="#i-IG"/></svg> <span>Ver Instagram da Vynox</span> <svg class="ic" aria-hidden="true"><use href="#i-ArrowUpRight"/></svg></a></div>
+ </div>
+ <div class="reels" data-in role="group" aria-label="Exemplos de composição para o Instagram"><button class="post" style="--n:0" aria-label="Ampliar arte 1, Saia do comum.">
+<span class="art art1"><img alt="" loading="lazy" src="assets/estudio/18.webp"><small>Marca</small><strong>Saia do<br>comum.</strong><i>VX &nbsp; / &nbsp; 01</i></span><svg class="ic" aria-hidden="true"><use href="#i-Expand"/></svg></button>
+<button class="post" style="--n:1" aria-label="Ampliar arte 2, Outra realidade.">
+<span class="art art2"><img alt="" loading="lazy" src="assets/estudio/11.webp"><small>Tecnologia</small><strong>Outra<br>realidade.</strong><i>VX &nbsp; / &nbsp; 02</i></span><svg class="ic" aria-hidden="true"><use href="#i-Expand"/></svg></button>
+<button class="post" style="--n:2" aria-label="Ampliar arte 3, Olhares de verão.">
+<span class="art art3"><img alt="" loading="lazy" src="assets/estudio/9.webp"><small>Coleção</small><strong>Olhares<br>de verão.</strong><i>VX &nbsp; / &nbsp; 03</i></span><svg class="ic" aria-hidden="true"><use href="#i-Expand"/></svg></button>
+<button class="post" style="--n:3" aria-label="Ampliar arte 4, Preto absoluto.">
+<span class="art art0"><img alt="" loading="lazy" src="assets/estudio/24.webp"><small>Design</small><strong>Preto<br>absoluto.</strong><i>VX &nbsp; / &nbsp; 04</i></span><svg class="ic" aria-hidden="true"><use href="#i-Expand"/></svg></button>
+<button class="post" style="--n:4" aria-label="Ampliar arte 5, Verde oliva.">
+<span class="art art1"><img alt="" loading="lazy" src="assets/estudio/27.webp"><small>Editorial</small><strong>Verde<br>oliva.</strong><i>VX &nbsp; / &nbsp; 05</i></span><svg class="ic" aria-hidden="true"><use href="#i-Expand"/></svg></button>
+<button class="post" style="--n:5" aria-label="Ampliar arte 6, Vermelho intenso.">
+<span class="art art2"><img alt="" loading="lazy" src="assets/estudio/15.webp"><small>Moda</small><strong>Vermelho<br>intenso.</strong><i>VX &nbsp; / &nbsp; 06</i></span><svg class="ic" aria-hidden="true"><use href="#i-Expand"/></svg></button>
+<button class="post" style="--n:0" aria-label="Ampliar arte 7, Na palma da mão.">
+<span class="art art3"><img alt="" loading="lazy" src="assets/estudio/8.webp"><small>Produtos</small><strong>Na palma<br>da mão.</strong><i>VX &nbsp; / &nbsp; 07</i></span><svg class="ic" aria-hidden="true"><use href="#i-Expand"/></svg></button>
+<button class="post" style="--n:1" aria-label="Ampliar arte 8, Fim de tarde.">
+<span class="art art0"><img alt="" loading="lazy" src="assets/estudio/14.webp"><small>Luz natural</small><strong>Fim de<br>tarde.</strong><i>VX &nbsp; / &nbsp; 08</i></span><svg class="ic" aria-hidden="true"><use href="#i-Expand"/></svg></button>
+<button class="post" style="--n:2" aria-label="Ampliar arte 9, Depois das dez.">
+<span class="art art1"><img alt="" loading="lazy" src="assets/estudio/21.webp"><small>Cultura</small><strong>Depois<br>das dez.</strong><i>VX &nbsp; / &nbsp; 09</i></span><svg class="ic" aria-hidden="true"><use href="#i-Expand"/></svg></button>
+<button class="post" style="--n:3" aria-label="Ampliar arte 10, O frio chegou.">
+<span class="art art2"><img alt="" loading="lazy" src="assets/estudio/16.webp"><small>Inverno</small><strong>O frio<br>chegou.</strong><i>VX &nbsp; / &nbsp; 10</i></span><svg class="ic" aria-hidden="true"><use href="#i-Expand"/></svg></button>
+<button class="post" style="--n:4" aria-label="Ampliar arte 11, Perto do céu.">
+<span class="art art3"><img alt="" loading="lazy" src="assets/estudio/23.webp"><small>Viagens</small><strong>Perto<br>do céu.</strong><i>VX &nbsp; / &nbsp; 11</i></span><svg class="ic" aria-hidden="true"><use href="#i-Expand"/></svg></button>
+<button class="post" style="--n:5" aria-label="Ampliar arte 12, Azul profundo.">
+<span class="art art0"><img alt="" loading="lazy" src="assets/estudio/22.webp"><small>Beleza</small><strong>Azul<br>profundo.</strong><i>VX &nbsp; / &nbsp; 12</i></span><svg class="ic" aria-hidden="true"><use href="#i-Expand"/></svg></button>
+<button class="post" style="--n:0" aria-label="Ampliar arte 13, Aperte enter.">
+<span class="art art1"><img alt="" loading="lazy" src="assets/estudio/6.webp"><small>Lançamento</small><strong>Aperte<br>enter.</strong><i>VX &nbsp; / &nbsp; 13</i></span><svg class="ic" aria-hidden="true"><use href="#i-Expand"/></svg></button>
+<button class="post" style="--n:1" aria-label="Ampliar arte 14, Luz dourada.">
+<span class="art art2"><img alt="" loading="lazy" src="assets/estudio/7.webp"><small>Retratos</small><strong>Luz<br>dourada.</strong><i>VX &nbsp; / &nbsp; 14</i></span><svg class="ic" aria-hidden="true"><use href="#i-Expand"/></svg></button>
+<button class="post" style="--n:2" aria-label="Ampliar arte 15, Olho no olho.">
+<span class="art art3"><img alt="" loading="lazy" src="assets/estudio/20.webp"><small>Bastidores</small><strong>Olho<br>no olho.</strong><i>VX &nbsp; / &nbsp; 15</i></span><svg class="ic" aria-hidden="true"><use href="#i-Expand"/></svg></button>
+<button class="post" style="--n:3" aria-label="Ampliar arte 16, Sempre por perto.">
+<span class="art art0"><img alt="" loading="lazy" src="assets/estudio/19.webp"><small>Conexões</small><strong>Sempre<br>por perto.</strong><i>VX &nbsp; / &nbsp; 16</i></span><svg class="ic" aria-hidden="true"><use href="#i-Expand"/></svg></button>
+<button class="post" style="--n:4" aria-label="Ampliar arte 17, Novas ideias.">
+<span class="art art1"><img alt="" loading="lazy" src="assets/estudio/12.webp"><small>Pessoas</small><strong>Novas<br>ideias.</strong><i>VX &nbsp; / &nbsp; 17</i></span><svg class="ic" aria-hidden="true"><use href="#i-Expand"/></svg></button>
+<button class="post" style="--n:5" aria-label="Ampliar arte 18, Tudo integrado.">
+<span class="art art2"><img alt="" loading="lazy" src="assets/estudio/25.webp"><small>Digital</small><strong>Tudo<br>integrado.</strong><i>VX &nbsp; / &nbsp; 18</i></span><svg class="ic" aria-hidden="true"><use href="#i-Expand"/></svg></button></div>
+ <div class="wrap reeltools"><div><span class="kicker">Coleção de exemplos</span> <span class="post-count">01 – 06</span> / 18</div>
+ <div class="arrows"><button class="round" data-reel="-1" aria-label="Artes anteriores"><svg class="ic" aria-hidden="true"><use href="#i-ArrowLeft"/></svg></button><button class="round" data-reel="1" aria-label="Próximas artes"><svg class="ic" aria-hidden="true"><use href="#i-ArrowRight"/></svg></button></div></div>
+</section>
+<section id="oferta" class="offer section">
+ <div class="wrap package">
+  <div class="purchase">
+   <div data-in class="kicker"><b></b>Investimento</div>
+   <h2 data-in>Presença digital <em>completa.</em></h2>
+   <div class="payment" data-in>
+    <div class="ticket">
+     <svg viewBox="0 0 600 340" class="foil" preserveAspectRatio="none" aria-hidden="true"><g><path d="M80 370 C491 390 212 -38 680 34" />
+<path d="M76 370 C483 386 218 -29 680 39" />
+<path d="M72 370 C475 382 224 -20 680 44" />
+<path d="M68 370 C467 378 230 -11 680 49" />
+<path d="M64 370 C459 374 236 -2 680 54" />
+<path d="M60 370 C451 370 242 7 680 59" />
+<path d="M56 370 C443 366 248 16 680 64" />
+<path d="M52 370 C435 362 254 25 680 69" />
+<path d="M48 370 C427 358 260 34 680 74" />
+<path d="M44 370 C419 354 266 43 680 79" />
+<path d="M40 370 C411 350 272 52 680 84" />
+<path d="M36 370 C403 346 278 61 680 89" />
+<path d="M32 370 C395 342 284 70 680 94" />
+<path d="M28 370 C387 338 290 79 680 99" />
+<path d="M24 370 C379 334 296 88 680 104" />
+<path d="M20 370 C371 330 302 97 680 109" />
+<path d="M16 370 C363 326 308 106 680 114" />
+<path d="M12 370 C355 322 314 115 680 119" />
+<path d="M8 370 C347 318 320 124 680 124" />
+<path d="M4 370 C339 314 326 133 680 129" />
+<path d="M0 370 C331 310 332 142 680 134" />
+<path d="M-4 370 C323 306 338 151 680 139" />
+<path d="M-8 370 C315 302 344 160 680 144" />
+<path d="M-12 370 C307 298 350 169 680 149" />
+<path d="M-16 370 C299 294 356 178 680 154" />
+<path d="M-20 370 C291 290 362 187 680 159" />
+<path d="M-24 370 C283 286 368 196 680 164" />
+<path d="M-28 370 C275 282 374 205 680 169" />
+<path d="M-32 370 C267 278 380 214 680 174" />
+<path d="M-36 370 C259 274 386 223 680 179" />
+<path d="M-40 370 C251 270 392 232 680 184" />
+<path d="M-44 370 C243 266 398 241 680 189" />
+<path d="M-48 370 C235 262 404 250 680 194" />
+<path d="M-52 370 C227 258 410 259 680 199" />
+<path d="M-56 370 C219 254 416 268 680 204" />
+<path d="M-60 370 C211 250 422 277 680 209" />
+<path d="M-64 370 C203 246 428 286 680 214" /></g></svg>
+     <div class="once">Pagamento único</div>
+     <div class="price" aria-label="750 reais"><span>R$</span> <b>750</b></div>
+     <a class="btn orange" target="_blank" rel="noopener noreferrer" href="https://wa.me/5554999150639?text=Ol%C3%A1%2C%20Vynox%21%20Quero%20contratar%20a%20Presen%C3%A7a%20Digital%20Completa%20por%20R%24%20750."><svg class="ic" aria-hidden="true"><use href="#i-WA"/></svg> Quero o pacote</a>
+    </div>
+   </div>
+  </div>
+  <div class="included"><h3 data-in>O que está incluído</h3>
+   <ol data-in><li style="--n:0"><span class="perk"><svg class="ic" aria-hidden="true"><use href="#i-MonitorSmartphone"/></svg></span><span><strong>Site exclusivo</strong><small>Design profissional</small></span></li>
+<li style="--n:1"><span class="perk"><svg class="ic" aria-hidden="true"><use href="#i-Gauge"/></svg></span><span><strong>Desempenho e SEO</strong><small>Otimização do site</small></span></li>
+<li style="--n:2"><span class="perk"><svg class="ic" aria-hidden="true"><use href="#i-MapPin"/></svg></span><span><strong>Perfil no Google</strong><small>Sua empresa no Maps</small></span></li>
+<li style="--n:3"><span class="perk"><svg class="ic" aria-hidden="true"><use href="#i-IG"/></svg></span><span><strong>Instagram</strong><small>Bio, destaques e feed</small></span></li>
+<li style="--n:4"><span class="perk"><svg class="ic" aria-hidden="true"><use href="#i-Gallery"/></svg></span><span><strong>18 artes</strong><small>Posts personalizados</small></span></li>
+<li style="--n:5"><span class="perk"><svg class="ic" aria-hidden="true"><use href="#i-Brand"/></svg></span><span><strong>Identidade visual</strong><small>Marca nas redes sociais</small></span></li>
+<li style="--n:6"><span class="perk"><svg class="ic" aria-hidden="true"><use href="#i-WA"/></svg></span><span><strong>WhatsApp Business</strong><small>Perfil, catálogo e mensagens</small></span></li>
+<li style="--n:7"><span class="perk"><svg class="ic" aria-hidden="true"><use href="#i-Connect"/></svg></span><span><strong>Integrações</strong><small>Site, mapas e formulários no WhatsApp</small></span></li>
+<li style="--n:8"><span class="perk"><svg class="ic" aria-hidden="true"><use href="#i-ChartNoAxesCombined"/></svg></span><span><strong>Análise de visitas</strong><small>Ferramentas do Google</small></span></li>
+<li style="--n:9"><span class="perk"><svg class="ic" aria-hidden="true"><use href="#i-ChartSpline"/></svg></span><span><strong>Acompanhamento</strong><small>Resultados e desempenho</small></span></li></ol>
+  </div>
+ </div>
+</section>
+<section id="servicos" class="services light sequence">
+ <div class="wrap screen">
+  <div class="heading"><div><div class="kicker" data-in><b></b>Outros serviços</div><h2 data-in>Projetos <em>sob medida.</em></h2></div>
+  <p data-in>Precisa de algo além do pacote? Montamos um orçamento à parte com base no objetivo, nas telas, nas integrações e no prazo.</p></div>
+  <div class="solutions" id="solucoes-carousel">
+   <div class="service-list rail" data-in><button aria-label="Sites institucionais" title="Sites institucionais" aria-pressed="true"><svg class="ic" aria-hidden="true"><use href="#i-Monitor"/></svg><span>Sites institucionais</span><svg class="ic" aria-hidden="true"><use href="#i-ArrowRight"/></svg></button>
+<button aria-label="Landing pages" title="Landing pages" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-PanelTop"/></svg><span>LP</span><svg class="ic" aria-hidden="true"><use href="#i-ArrowRight"/></svg></button>
+<button aria-label="Lojas virtuais" title="Lojas virtuais" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-ShoppingBag"/></svg><span>Lojas virtuais</span><svg class="ic" aria-hidden="true"><use href="#i-ArrowRight"/></svg></button>
+<button aria-label="Software sob medida" title="Software sob medida" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-CodeXml"/></svg><span>Software sob medida</span><svg class="ic" aria-hidden="true"><use href="#i-ArrowRight"/></svg></button>
+<button id="performance" aria-label="SEO e desempenho" title="SEO e desempenho" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-Gauge"/></svg><span>SEO e desempenho</span><svg class="ic" aria-hidden="true"><use href="#i-ArrowRight"/></svg></button>
+<button aria-label="Integrações e APIs" title="Integrações e APIs" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-Connect"/></svg><span>Integrações e APIs</span><svg class="ic" aria-hidden="true"><use href="#i-ArrowRight"/></svg></button>
+</div>
+   <div class="service-art slide-deck" data-in role="region" aria-label="Serviços sob medida. Role a página ou use as setas para trocar." tabindex="0">
+    <article class="service slide on">
+   <img loading="lazy" alt="" src="assets/estudio/26.webp"><div>
+   <small>01 / 06</small><h3>Sites institucionais</h3><p>Organize serviços, portfólio e canais de contato em um site que cresce com sua empresa.</p><a class="btn white" target="_blank" rel="noopener noreferrer" href="https://wa.me/5554999150639?text=Ol%C3%A1%2C%20Vynox%21%20Quero%20um%20or%C3%A7amento%20para%20sites%20institucionais.">Solicitar orçamento <svg class="ic" aria-hidden="true"><use href="#i-ArrowUpRight"/></svg></a>
+   </div>
+  </article>
+<article class="service slide" inert>
+   <img loading="lazy" alt="Interface de uma landing page em dispositivos móveis" src="assets/estudio/26.webp"><div>
+   <small>02 / 06</small><h3>Landing pages</h3><p>Direcione uma campanha para uma página dedicada, com uma oferta clara e um caminho curto até o contato.</p><a class="btn white" target="_blank" rel="noopener noreferrer" href="https://wa.me/5554999150639?text=Ol%C3%A1%2C%20Vynox%21%20Quero%20um%20or%C3%A7amento%20para%20landing%20pages.">Solicitar orçamento <svg class="ic" aria-hidden="true"><use href="#i-ArrowUpRight"/></svg></a>
+   </div>
+  </article>
+<article class="service slide" inert>
+   <img loading="lazy" alt="Interface digital para loja virtual e experiência de compra" src="assets/estudio/10.webp"><div>
+   <small>03 / 06</small><h3>Lojas virtuais</h3><p>Apresente o catálogo e conecte carrinho, pagamentos e pedidos em uma experiência de compra no celular e no computador.</p><a class="btn white" target="_blank" rel="noopener noreferrer" href="https://wa.me/5554999150639?text=Ol%C3%A1%2C%20Vynox%21%20Quero%20um%20or%C3%A7amento%20para%20lojas%20virtuais.">Solicitar orçamento <svg class="ic" aria-hidden="true"><use href="#i-ArrowUpRight"/></svg></a>
+   </div>
+  </article>
+<article class="service slide" inert>
+   <img loading="lazy" alt="" src="assets/estudio/8.webp"><div>
+   <small>04 / 06</small><h3>Software sob medida</h3><p>Centralize tarefas recorrentes em um painel feito para a rotina e as permissões da sua equipe.</p><a class="btn white" target="_blank" rel="noopener noreferrer" href="https://wa.me/5554999150639?text=Ol%C3%A1%2C%20Vynox%21%20Quero%20um%20or%C3%A7amento%20para%20software%20sob%20medida.">Solicitar orçamento <svg class="ic" aria-hidden="true"><use href="#i-ArrowUpRight"/></svg></a>
+   </div>
+  </article>
+<article class="service slide" inert>
+   <img loading="lazy" alt="" src="assets/estudio/17.webp"><div>
+   <small>05 / 06</small><h3>SEO e desempenho</h3><p>Melhoramos a presença nas buscas e avaliamos a velocidade, a resposta aos toques e a estabilidade da página.</p><a class="btn white" target="_blank" rel="noopener noreferrer" href="https://wa.me/5554999150639?text=Ol%C3%A1%2C%20Vynox%21%20Quero%20um%20or%C3%A7amento%20para%20seo%20e%20desempenho.">Solicitar orçamento <svg class="ic" aria-hidden="true"><use href="#i-ArrowUpRight"/></svg></a>
+   </div>
+  </article>
+<article class="service slide" inert>
+   <img loading="lazy" alt="" src="assets/estudio/19.webp"><div>
+   <small>06 / 06</small><h3>Integrações e APIs</h3><p>Conecte pagamentos, agenda, formulários e ferramentas de atendimento para reduzir o trabalho manual.</p><a class="btn white" target="_blank" rel="noopener noreferrer" href="https://wa.me/5554999150639?text=Ol%C3%A1%2C%20Vynox%21%20Quero%20um%20or%C3%A7amento%20para%20integra%C3%A7%C3%B5es%20e%20apis.">Solicitar orçamento <svg class="ic" aria-hidden="true"><use href="#i-ArrowUpRight"/></svg></a>
+   </div>
+  </article>
+
+   </div>
+   <span class="sr" aria-live="polite"></span>
+  </div>
+ </div>
+</section>
+<section class="section process" id="processo"><div class="wrap">
+ <div class="kicker" data-in><b></b>Como trabalhamos</div><h2 data-in>Do briefing <em>ao ar.</em></h2>
+ <div class="step-line" id="entrega"><div class="thread" aria-hidden="true"><i></i></div><article data-in><div><span>01</span><svg class="ic" aria-hidden="true"><use href="#i-MessageCircle"/></svg></div><h3>Descoberta</h3><p>Alinhamos público, objetivo e prioridades. Você sabe o que entra no projeto e quando revisar cada etapa.</p></article>
+<article data-in><div><span>02</span><svg class="ic" aria-hidden="true"><use href="#i-Layers"/></svg></div><h3>Design</h3><p>Definimos a hierarquia das páginas e a identidade visual. Você revisa o desenho antes do desenvolvimento.</p></article>
+<article data-in><div><span>03</span><svg class="ic" aria-hidden="true"><use href="#i-CodeXml"/></svg></div><h3>Desenvolvimento</h3><p>Construímos as telas, conectamos as ferramentas e testamos navegação, SEO e desempenho.</p></article>
+<article data-in><div><span>04</span><svg class="ic" aria-hidden="true"><use href="#i-Globe"/></svg></div><h3>Publicação</h3><p>Cuidamos do domínio, DNS e SSL. Você recebe o código organizado e documentado para hospedar onde quiser.</p></article></div>
+ </div>
+</section>
+<section id="diagnostico" class="diagnosis">
+ <div class="wrap panel" data-in>
+ <div><div class="kicker"><b></b>Diagnóstico</div><h2>O que trava<br><em>seu site?</em></h2><p>Marque o que acontece no dia a dia. Sua seleção vai pronta para a conversa no WhatsApp.</p></div>
+ <div class="checklist"><label><input type="checkbox"><span><svg class="ic" aria-hidden="true"><use href="#i-Check"/></svg></span>Demora para carregar no celular</label>
+<label><input type="checkbox"><span><svg class="ic" aria-hidden="true"><use href="#i-Check"/></svg></span>Não aparece nas buscas da minha cidade</label>
+<label><input type="checkbox"><span><svg class="ic" aria-hidden="true"><use href="#i-Check"/></svg></span>Recebo poucos contatos pelo site</label>
+<label><input type="checkbox"><span><svg class="ic" aria-hidden="true"><use href="#i-Check"/></svg></span>O conteúdo está desatualizado ou é difícil de editar</label>
+<label><input type="checkbox"><span><svg class="ic" aria-hidden="true"><use href="#i-Check"/></svg></span>O layout quebra em telas pequenas</label>
+ <div class="send"><output aria-live="polite">0 de 5 sinais</output><a id="send" class="btn orange" target="_blank" rel="noopener noreferrer" href="https://wa.me/5554999150639?text=Ol%C3%A1%2C%20Vynox%21%20Gostaria%20de%20uma%20avalia%C3%A7%C3%A3o%20do%20meu%20site.">Pedir avaliação <svg class="ic" aria-hidden="true"><use href="#i-ArrowUpRight"/></svg></a></div>
+ </div></div>
+</section>
+<section id="faq" class="faq section">
+ <div class="wrap"><div><div class="kicker" data-in><b></b>Perguntas frequentes</div><h2 data-in>Ficou com<br><em>dúvidas?</em></h2>
+ <a class="link" target="_blank" rel="noopener noreferrer" href="https://wa.me/5554999150639?text=Ol%C3%A1%2C%20Vynox%21%20Tenho%20uma%20d%C3%BAvida%20sobre%20os%20servi%C3%A7os%20da%20Vynox.">Falar com a equipe <svg class="ic" aria-hidden="true"><use href="#i-ArrowUpRight"/></svg></a></div>
+ <div><details data-in><summary>O que inclui a Presença Digital Completa?<svg class="ic" aria-hidden="true"><use href="#i-Plus"/></svg></summary><div><p>São dez entregas por R$ 750 em pagamento único, incluindo site, SEO, Google, Instagram com 18 artes, identidade visual, WhatsApp Business, integrações e análise. <a href="#oferta">Confira a lista completa.</a></p></div></details>
+<details data-in><summary>Vocês registram o domínio do meu site?<svg class="ic" aria-hidden="true"><use href="#i-Plus"/></svg></summary><div><p>Sim. Cuidamos do registro ou da transferência do domínio, da configuração de DNS e do certificado SSL, com renovação automática.</p></div></details>
+<details data-in><summary>O que acontece se o tráfego crescer?<svg class="ic" aria-hidden="true"><use href="#i-Plus"/></svg></summary><div><p>Picos pontuais não geram cobrança extra. Se o crescimento for constante, conversamos sobre um plano que acompanhe o novo volume de acessos.</p></div></details>
+<details data-in><summary>Posso ficar com o código do projeto?<svg class="ic" aria-hidden="true"><use href="#i-Plus"/></svg></summary><div><p>Sim. Entregamos o código-fonte organizado e documentado. Você pode hospedar onde quiser.</p></div></details>
+<details data-in><summary>Vocês atendem projetos pequenos?<svg class="ic" aria-hidden="true"><use href="#i-Plus"/></svg></summary><div><p>Sim. Trabalhamos desde uma única página de campanha até plataformas completas. Ajustamos o escopo ao momento do negócio.</p></div></details>
+<details data-in><summary>Como funciona a presença no Google?<svg class="ic" aria-hidden="true"><use href="#i-Plus"/></svg></summary><div><p>Configuramos o Perfil da Empresa com as informações do negócio, área de atendimento e meios de contato. A posição nos resultados varia com a pesquisa, a distância e a concorrência local.</p></div></details></div></div>
+</section>
+<section id="comecar" class="end">
+ <div class="wrap"><div class="kicker" data-in><b></b>Fale com a Vynox</div><h2 data-in>Vamos tirar seu<br>projeto <em>do papel?</em></h2>
+ <a data-in class="btn orange" target="_blank" rel="noopener noreferrer" href="https://wa.me/5554999150639?text=Ol%C3%A1%2C%20Vynox%21%20Quero%20tirar%20meu%20projeto%20do%20papel."><svg class="ic" aria-hidden="true"><use href="#i-WA"/></svg> Chamar no WhatsApp</a></div>
+ <canvas class="silk" aria-hidden="true"></canvas>
+</section>
+</main>
+<footer id="contato">
+ <div class="wrap">
+ <div class="foot" data-in>
+ <div><a class="logo" href="#topo"><img src="assets/marca/vynox.png" alt="Vynox" width="320" height="107" loading="lazy"></a><p>Sites, Google e Instagram para empresas.</p></div>
+ <div><strong>Explore</strong><a href="#pacote">O pacote</a><a href="#artes">Instagram</a><a href="#oferta">Investimento</a><a href="#projetos">Projetos</a></div>
+ <div><strong>Vynox</strong><a href="#servicos">Serviços</a><a href="#processo">Processo</a><a href="#diagnostico">Diagnóstico</a><a href="#faq">Dúvidas</a></div>
+ <div><strong>Contato</strong><a target="_blank" rel="noopener noreferrer" href="https://wa.me/5554999150639?text=Ol%C3%A1%2C%20Vynox%21%20Quero%20conversar%20sobre%20um%20projeto.">WhatsApp</a><a target="_blank" rel="noopener noreferrer" href="https://www.instagram.com/vynox.web/">Instagram <svg class="ic" aria-hidden="true"><use href="#i-ArrowUpRight"/></svg></a></div>
+ <a class="round" href="#topo" aria-label="Voltar ao topo"><svg class="ic" aria-hidden="true"><use href="#i-ArrowUp"/></svg></a></div>
+ <div class="legal"><span>© 2026 Vynox. Todos os direitos reservados.</span><a href="privacidade.html">Privacidade</a></div>
+ </div>
+</footer>
+<a class="whatsapp-float" href="https://wa.me/5554999150639?text=Ol%C3%A1%2C%20Vynox%21%20Quero%20conversar%20sobre%20um%20projeto." target="_blank" rel="noopener noreferrer" aria-label="Falar com a Vynox pelo WhatsApp"><svg class="ic" aria-hidden="true"><use href="#i-WA"/></svg></a>
+<dialog id="viewer" aria-label="Exemplos de artes"><div class="viewerBody"><button class="round close" aria-label="Fechar galeria"><svg class="ic" aria-hidden="true"><use href="#i-X"/></svg></button>
+ <div class="big"></div>
+ <div class="viewfoot"><button class="round" data-view="-1" aria-label="Arte anterior"><svg class="ic" aria-hidden="true"><use href="#i-ArrowLeft"/></svg></button><span aria-live="polite"></span><button data-view="1" class="round" aria-label="Próxima arte"><svg class="ic" aria-hidden="true"><use href="#i-ArrowRight"/></svg></button></div>
+</div></dialog>
+</body>
+</html>

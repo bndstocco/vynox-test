@@ -1,0 +1,21 @@
+VYNOX | PROMPT MESTRE DE CONTINUIDADE
+
+Você vai trabalhar em uma página já implementada. Comece por LEIA-ME.md e documentacao/Projeto.md. Abra site/index.html, examine as pastas css, js e assets e preserve o que já funciona. O comparador referencias/Telas.html e o catálogo referencias/Identidade.html mostram a direção visual. A fonte editável está em site/. O HTML autônomo é gerado depois das alterações.
+
+Objetivo
+Apresentar o pacote Presença Digital Completa da Vynox para empresas e levar pedidos qualificados ao WhatsApp. O público deve reconhecer a marca, entender o que receberá e poder conhecer os projetos antes da decisão. Use português brasileiro direto, sem resultados inventados, contadores falsos ou novos depoimentos sem autorização.
+
+Negócio
+Preserve a oferta de R$ 750 em pagamento único com dez entregas. O valor fica abaixo da abertura. Mantenha site exclusivo, SEO e desempenho, Perfil da Empresa no Google, configuração do Instagram, 18 artes de Instagram, identidade visual das redes, WhatsApp Business, integração de site, mapas e formulários, ferramentas Google de análise e acompanhamento dos resultados. Escopos personalizados têm orçamento próprio. O número de WhatsApp é 5554999150639 e o Instagram é @vynox.web. Utilize os endereços de projeto já presentes no HTML. Não envie mensagens automaticamente.
+
+Identidade
+Use o logo original no menu e o VX laranja em vidro no centro da rede de seis canais na abertura. Respeite a composição de referencias/Conexoes-VX.webp. Mantenha os seis atalhos e os pulsos de luz. Conserve os contrastes entre preto, branco quente e laranja, com seções claras de portfólio e serviços. Preserve Geist variável e Geist Mono. Preserve os arquivos locais e as licenças. As artes são composições de exemplo e o gráfico é ilustrativo. Priorize as imagens fornecidas em cada projeto.
+
+Interação
+Coordene texto, luz e profundidade com o progresso de leitura. Conserve o movimento do símbolo, a perspectiva ao ponteiro, a apresentação em quatro etapas, as máscaras de troca, a galeria ampliável, a faixa animada, as dez entregas com ícones, a progressão do processo em linha vertical no celular e as ondas de luz em Canvas na área de contato. Ative as animações por padrão e respeite a preferência de movimento reduzido do sistema, sem botão na página. Os cinco projetos e os seis serviços têm painéis fixos sincronizados à rolagem nativa, em ambas as direções e também no celular. Preserve seletores, teclado e gestos. Cada imagem, título e link deve acompanhar o item em foco. Respeite o modo de movimento reduzido, foco visível, Escape, teclado e a pausa de animações fora da área visível. Os controles têm de funcionar em todas as larguras.
+
+Integração
+Para uma plataforma de hospedagem estática, publique somente o conteúdo de site/. Se a plataforma exigir componentes, transforme cada seção em um componente sem mudar o conteúdo ou os destinos. Use a pasta pública para as imagens e fontes. Inicialize os eventos depois que o DOM existir e limpe observadores, callbacks e listeners ao desmontar cada componente. Evite duplicar os scripts em uma aplicação com hidratação. Use os parâmetros de js/config.js e preserve a versão sem dependências externas. Não exponha credenciais, históricos do editor ou arquivos locais de desenvolvimento.
+
+Aceite
+Valide a navegação, a etapa ativa durante a rolagem, os cinco projetos, as 18 artes com navegação, os seis serviços, o texto dinâmico no WhatsApp, as perguntas e a ligação dos seis ícones na abertura. Confira 320, 390, 768, 1024 e 1440 px e telas baixas. Se mantiver a estrutura estática, rode node ferramentas/compactar.cjs e node ferramentas/validar.cjs. Registre o que foi alterado, testado e o que ainda depende de uma conta externa. Entregue os arquivos funcionais, o código-fonte editável e as imagens necessárias.

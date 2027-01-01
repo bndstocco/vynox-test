@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Comparador de telas · Vynox</title>
+<style>
+@font-face{font-family:Geist;src:url('../site/assets/fontes/geist.woff2')}
+*{box-sizing:border-box}body{margin:0;background:#161615;color:white;font:14px Geist,Arial,sans-serif}
+header{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 3vw;flex-wrap:wrap;background:#080808}
+strong{font-size:18px;letter-spacing:-.04em}strong b{color:#ff6524}
+nav{display:flex;flex-wrap:wrap;gap:6px}button,a{border:none;text-decoration:none;color:white;font:inherit;background:#262626;padding:10px 14px;border-radius:30px;cursor:pointer}button[aria-pressed=true],a{background:#b53800}
+main{display:grid;place-items:center;padding:14px 0;overflow:hidden}iframe{display:block;transform-origin:top left;border:0;background:#040813}
+p{color:#afc2dc;margin:0 20px 10px;text-align:center;font-size:12px}
+</style>
+<header><strong>VY<b>NOX</b></strong><nav aria-label="Largura da prévia"><button data-w="320" data-h="600">320</button><button data-w="390" data-h="844">390</button><button data-w="768" data-h="1024">768</button><button data-w="1024" data-h="768">1024</button><button data-w="1440" data-h="900">1440</button></nav><a href="../site/index.html" target="_blank" rel="noopener">Abrir em tela inteira ↗</a></header>
+<main><div><iframe src="../site/index.html" title="Página interativa da Vynox"></iframe></div></main>
+<p>Escolha uma largura em pixels e role dentro da página. A escala se ajusta à sua janela.</p>
+<script>
+const screenBox=document.querySelector('main div'),frame=document.querySelector('iframe'),buttons=[...document.querySelectorAll('button')]
+let active=buttons[innerWidth<760?1:4];
+function layout(){
+ const {w,h}=active.dataset,zoom=Math.min((innerWidth-24)/w,Math.max(280,innerHeight-document.querySelector('header').offsetHeight-78)/h,1)
+ frame.width=w;frame.height=h;frame.style.transform='scale('+zoom+')'
+ screenBox.style.width=w*zoom+'px';screenBox.style.height=h*zoom+'px'
+ buttons.forEach(b=>b.setAttribute('aria-pressed',b===active))
+}
+buttons.forEach(b=>b.onclick=()=>{active=b;layout()});layout();window.addEventListener('resize',layout)
+</script></html>
