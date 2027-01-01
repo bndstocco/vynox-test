@@ -49,7 +49,7 @@
 .graph svg:not(.ic){margin:4cqw 0;width:100%;background:repeating-linear-gradient(#ffffff12 0 1px,transparent 1px 25%)}
 .graph small{font:400 2cqw Mono;text-transform:uppercase;color:var(--sub)}
 /* Portfólio */
-.showcase{height:clamp(720px,72vw,980px);background:#181818}
+.showcase{height:clamp(460px,46vw,660px);background:#181818}
 .project{display:flex;align-items:end;padding:5%;color:white;pointer-events:none}
 .project.on{pointer-events:auto}
 .project>img{z-index:-2;object-position:50% 45%}

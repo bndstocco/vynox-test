@@ -61,8 +61,6 @@
    if(VX.pinned){
      const top=window.scrollY+$('.story').getBoundingClientRect().top-$('.nav').offsetHeight;
      window.scrollTo({top:top+i*VX.step,behavior:'instant'});
-   }else if($('.frames').getBoundingClientRect().bottom < innerHeight*.3 || $('.frames').getBoundingClientRect().top > innerHeight*.52){
-     $('.frames').scrollIntoView({block:'start'})
    }
  }
  chapters.forEach((b,i)=>b.onclick=()=>goToChapter(i));
